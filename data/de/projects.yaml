@@ -1,0 +1,32 @@
+projects:
+  - title: AskCarlJung
+    description: >-
+      RAG-System über die Bücher von C. G. Jung. Es antwortet nur aus seinen
+      Texten, zitiert Buch, Kapitel und tatsächlichen Autor und lehnt ab, wenn
+      die Antwort nicht in den Texten steht. Läuft lokal (Ollama,
+      Postgres/pgvector, Docker). Ein Golden Set aus 41 Fragen misst die
+      Retrieval-Qualität (hit@5 0,95, MRR 0,89). Ein n8n-Workflow führt die
+      Evaluierung aus und meldet per Telegram, wenn die Qualität sinkt.
+
+  - title: KubunDictate
+    description: >-
+      Selbst gehosteter Speech-to-Text-Dienst. Whisper bleibt im GPU-VRAM eines
+      Heimservers geladen, und jeder Client im lokalen Netz transkribiert
+      darüber. Ersetzt ein kostenpflichtiges SaaS-Abonnement.
+    url: https://github.com/andresest83/kubundictate
+
+  - title: Kubun Notes
+    description: >-
+      Android-App für Notizen aus gedruckten Büchern, ohne sie zu markieren:
+      Seite fotografieren, OCR macht daraus auswählbaren Text. Das Diktat läuft
+      mit whisper.cpp vollständig auf dem Gerät, das Audio verlässt das Handy
+      nie. Zur Veröffentlichung bei Google Play eingereicht.
+    url: https://notes.kubun.live
+
+  - title: Kubun Translate
+    description: >-
+      Prototyp für Übersetzung im persönlichen Gespräch. Der Bildschirm ist
+      geteilt, die obere Hälfte um 180 Grad gedreht, sodass das Gegenüber
+      aufrecht liest. Verkettet Deepgram Speech-to-Text, DeepL-Übersetzung und
+      InWorld-Sprachsynthese.
+    url: https://translate.kubun.live

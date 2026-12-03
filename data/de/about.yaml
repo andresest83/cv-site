@@ -1,7 +1,11 @@
 paragraphs:
   - >-
-    Senior Software Engineer und Tech Lead mit {{yearsOfExperience}}+ Jahren
-    Erfahrung in der Entwicklung skalierbarer Webanwendungen und verteilter
-    Systeme. Leidenschaftlich für saubere Architektur, Developer Experience
-    und Mentoring von Engineering-Teams. Erfahren in Full-Stack-Entwicklung
-    mit Fokus auf Backend-Services, API-Design und Cloud-native Anwendungen.
+    Cloud Platform Engineer mit {{yearsOfExperience}} Jahren Erfahrung, vom
+    Rechenzentrum bis zu produktiven Daten- und AI-Plattformen auf AWS.
+    Schwerpunkt: Datenplattformen und GenAI-Lösungen von der Pipeline bis zur
+    Anwendung, etwa ein Iceberg-Lakehouse mit AWS Glue und PySpark und darauf
+    ein agentischer Text-to-SQL-Assistent auf Amazon Bedrock. Python, SQL,
+    Terraform und AWS CDK, mit CI/CD als Grundlage für den produktiven Betrieb.
+    Ehemals AWS Professional Services: Beratung direkt mit den
+    Engineering-Teams der Kunden, Projekte in sieben Ländern und drei Sprachen,
+    auch auf Deutsch.

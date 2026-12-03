@@ -1,124 +1,198 @@
-groups:
-  - company: Acme Corp
-    date: 'Mär 2021 - Heute'
-    title: Senior Software Engineer
-    location: Berlin, Deutschland · Remote
-    positions:
-      - date: 'Jan 2023 - Heute'
-        title: Tech Lead
-        project: 'Payment-Plattform'
-        technologies:
-          - TypeScript
-          - Node.js
-          - PostgreSQL
-          - Kubernetes
-          - AWS
-        overview: >-
-          Leitung des Payment-Plattform-Teams, verantwortlich für die
-          Verarbeitung von Millionen Transaktionen täglich.
-        teamFocus: >-
-          Aufbau und Skalierung der Zahlungsverarbeitungsinfrastruktur
-          bei wachsendem Transaktionsvolumen mit 99,99% Verfügbarkeit.
-        roleFocus: >-
-          Architekturentscheidungen, Code Reviews, Mentoring von
-          Junior-Entwicklern und Koordination mit Produkt- und
-          Plattform-Teams.
-        results:
-          - >-
-            Reduzierung der Zahlungsverarbeitungslatenz um 40% durch
-            Architektur-Redesign
-          - >-
-            Migration von Monolith zu Microservices — Deployment-Frequenz
-            von wöchentlich auf mehrmals täglich gesteigert
-          - >-
-            3 Junior-Entwickler zu Mid-Level-Beförderungen begleitet
+singles:
+  - company: Rackspace Technology
+    date: 'Mai 2025 - Heute'
+    title: Senior AWS DevOps Engineer
+    location: Berlin, Deutschland
+    overview: >-
+      Delivery Engineering für AWS-Umgebungen großer Unternehmen aus der
+      Automobilindustrie sowie aus Logistik und Schifffahrt (KRITIS).
+    technologies:
+      - Terraform
+      - Terragrunt
+      - Amazon Bedrock
+      - Apache Iceberg
+      - AWS Glue
+      - PySpark
+      - Amazon Athena
+      - AWS Lake Formation
+      - Transit Gateway
+      - GitLab CI/CD
+      - GitHub Actions
+      - Grafana
+    results:
+      - >-
+        Platform Engineering für sechs AWS-Projekte eines Automobilkonzerns,
+        vollständig in Terraform-Pipelines auf GitLab/GitHub: Migration von
+        GitLab zu GitHub, ein zentrales Grafana-Dashboard für alle sechs
+        Projekte (darunter ein RAG-System auf Amazon Bedrock) und
+        Security-Posture-Arbeit mit dem Kunden, um zwei Projekte nach PROD zu
+        bringen.
+      - >-
+        Aufbau einer GenAI-Datenplattform für einen Premium-Automobilhersteller:
+        eine ETL-Pipeline mit AWS Glue und PySpark konsolidiert
+        Produktionsdaten in einem Apache-Iceberg-Lakehouse. Darauf ein agentischer
+        Assistent auf Amazon Bedrock, der Athena über die Converse API abfragt.
+        Mitarbeitende aus der Produktion fragen jetzt in natürlicher Sprache,
+        statt auf den einen Engineer mit Zugriff auf die Oracle-Datenbank zu
+        warten. Der Assistent gibt das erzeugte SQL zurück.
+        Projekt vollständig auf Deutsch durchgeführt.
+      - >-
+        Migration von 42 der kritischsten AWS-Accounts eines Logistik- und
+        Schifffahrtsunternehmens auf ein standardisiertes Modell mit Terragrunt
+        und GitLab CI/CD in einer KRITIS-regulierten Umgebung, inklusive des
+        Shared Transit Gateway, über das alle rund 350 Accounts routen. Ein
+        AI-Coding-Agent übernahm die repetitive Umstellung, mit manuellem Review
+        und einem sauberen Terraform Plan als Abnahmekriterium für jedes
+        Repository.
+      - >-
+        DevOps für den Hub-and-Spoke-Data-Lake und die RAG-Plattform eines
+        Nutzfahrzeugherstellers: AWS CDK und GitLab CI/CD, accountübergreifende
+        Datenfreigabe mit Lake Formation und Behebung aller AWS-Security-Hub-Findings
+        im Account eines vLLM-basierten RAG-Workloads (Retrieval-Augmented
+        Generation).
 
-      - date: 'Mär 2021 - Dez 2022'
-        title: Senior Software Engineer
-        project: 'E-Commerce-Plattform'
-        technologies:
-          - TypeScript
-          - React
-          - Node.js
-          - PostgreSQL
-          - Redis
-        overview: >-
-          Full-Stack-Entwicklung an der E-Commerce-Kernplattform
-          mit 2M+ monatlich aktiven Nutzern.
-        teamFocus: >-
-          Bereitstellung neuer Features und Performance-Verbesserung
-          der kundenorientierten E-Commerce-Anwendung.
-        roleFocus: >-
-          Design und Implementierung von Backend-Services, API-Endpoints
-          und Datenbankschemas. Performance-Optimierung und Abbau
-          technischer Schulden.
-        results:
-          - >-
-            Echtzeit-Inventarsystem implementiert — Überverkaufsfälle
-            um 95% reduziert
-          - >-
-            Datenbankabfragen optimiert — Seitenladezeit um 60% reduziert
-          - >-
-            Integrationstests-Framework eingeführt, von 3 Teams übernommen
+  - company: MHP - A Porsche Company
+    date: 'Nov 2024 - Mai 2025'
+    title: Senior AWS Consultant
+    location: Berlin, Deutschland
+    technologies:
+      - Terraform
+      - ECS Fargate
+      - Trino / Starburst
+      - Flask
+      - Kubernetes
+      - ArgoCD
+      - GitHub Actions
+    results:
+      - >-
+        Konzeption und Deployment einer sicheren AWS-Middleware für Abfragen auf
+        Starburst-Daten: eine Flask-API mit OAuth2-Authentifizierung über Trino
+        mit mTLS und IAM, betrieben auf ECS Fargate hinter einem Application Load
+        Balancer, mit ECR, VPC Endpoints und KMS-verschlüsseltem Secrets Manager,
+        vollständig in Terraform. Dazu Indizierungsempfehlungen und Lasttests.
+      - >-
+        Migration eines manuell verwalteten Kubernetes-Clusters nach Terraform
+        und Einführung von GitOps-CI/CD mit GitHub Actions und ArgoCD.
 
-  - company: TechStart GmbH
-    date: 'Jun 2018 - Feb 2021'
-    title: Software Engineer
-    location: München, Deutschland
-    positions:
-      - date: 'Jan 2020 - Feb 2021'
-        title: Software Engineer
-        project: 'Datenanalyse-Plattform'
-        technologies:
-          - Python
-          - FastAPI
-          - PostgreSQL
-          - Docker
-          - AWS
-        overview: >-
-          Backend-Entwicklung für eine SaaS-Analyseplattform für
-          Unternehmenskunden.
-        teamFocus: >-
-          Aufbau der Datenerfassungs- und Verarbeitungspipeline für
-          Echtzeit-Analyse-Dashboards.
-        roleFocus: >-
-          Design von Datenmodellen, Implementierung von ETL-Pipelines
-          und Erstellung von REST-APIs für das Frontend-Team.
-        results:
-          - >-
-            Datenerfassungspipeline für 10M+ Events pro Tag aufgebaut
-          - >-
-            Berichterstellungszeit von 30 Minuten auf unter 2 Minuten
-            reduziert
+  - company: AWS Professional Services
+    date: 'Nov 2021 - Jul 2024'
+    title: DevOps Consultant
+    location: Berlin, Deutschland
+    overview: >-
+      Projekte für namhafte Unternehmen aus regulierten Branchen. Zwei dieser
+      Plattformen hat AWS später als Kundenreferenz veröffentlicht.
+    technologies:
+      - AWS CDK
+      - Python
+      - Terraform
+      - Amazon SageMaker
+      - Redshift Serverless
+      - MLflow
+      - AWS Glue
+      - PySpark
+      - Apache Iceberg
+      - EKS on Fargate
+      - Helm
+      - TFSec
+    links:
+      - label: 'AWS-Fallstudie: Boehringer Ingelheim, Dataland'
+        url: https://aws.amazon.com/solutions/case-studies/boehringer-ingelheim-case-study/
+      - label: 'AWS-Fallstudie: Covestro, Data Governance mit Amazon DataZone'
+        url: https://aws.amazon.com/blogs/big-data/scaling-data-governance-with-amazon-datazone-covestro-success-story/
+    results:
+      - >-
+        Boehringer Ingelheim, Dataland (ca. ein Jahr). GxP-regulierte
+        Unternehmensdatenplattform auf AWS, später von AWS als Kundenreferenz
+        veröffentlicht. Deployment des Data-Marketplace data.all von AWS
+        Professional Services in AWS CDK und Python: VPC Peering zwischen
+        Regionen, Amazon SageMaker, Redshift Serverless und MLflow.
+      - >-
+        Im selben Projekt in den letzten drei Monaten Leitung des
+        AWS-Delivery-Teams: Sprint Reviews mit dem Kunden, Priorisierung und
+        technische Schnittstelle zwischen AWS und Kunde.
+      - >-
+        Covestro Deutschland AG. Data Architect auf dem Serverless Data Lake
+        Framework (SDLF), Migration von Tableau-Prep-Flows nach AWS Glue
+        (PySpark). Das darauf aufgebaute DataZone-Data-Mesh hat AWS später als
+        Kundenreferenz veröffentlicht.
+      - >-
+        Aufbau der Plattform mit AWS CDK und GitLab CI/CD für ein
+        Data-Science-Team in der Chemiebranche: SageMaker Studio in einer
+        privaten VPC (nur VPC Endpoints) sowie eine
+        ereignisgesteuerte Pipeline mit S3, Step Functions, Textract und
+        DynamoDB für die Verarbeitung von Dokumenten und Bestellungen.
+      - >-
+        acierto.com (Spanien). Aufbau eines Observability-Stacks in Terraform
+        für EKS on Fargate: ADOT, Kube-Metriken und -Events, X-Ray und in Python
+        generierte CloudWatch-Dashboards. Präsentation der Ergebnisse beim
+        Kunden in Barcelona.
+      - >-
+        Terraform-Pipelines für EKS mit TFSec in CodeBuild für eine Mobile Bank
+        in Abu Dhabi, Cluster-Tools automatisiert mit Helm Charts.
+      - >-
+        Multi-Account-VPCs und Transit Gateway mit AWS CDK automatisiert, für
+        ein Telekommunikationsunternehmen in Israel.
 
-      - date: 'Jun 2018 - Dez 2019'
-        title: Junior Software Engineer
-        project: 'Interne Tools'
-        technologies:
-          - Python
-          - Django
-          - JavaScript
-          - Docker
-        overview: >-
-          Full-Stack-Entwicklung interner Produktivitätstools
-          und Automatisierung.
-        teamFocus: >-
-          Automatisierung manueller Prozesse und Erstellung von Tools
-          zur Verbesserung der Entwicklerproduktivität.
-        roleFocus: >-
-          End-to-End-Implementierung von Features vom Datenbankdesign
-          bis zur Frontend-UI.
-        results:
-          - >-
-            Deployment-Prozess automatisiert — Release-Zeit von
-            2 Stunden auf 15 Minuten reduziert
-          - >-
-            Internes Tool entwickelt, das dem Team 20 Stunden pro
-            Woche einspart
+  - company: Deutsche Bahn
+    date: 'Nov 2020 - Okt 2021'
+    title: AWS Cloud Administrator
+    location: Berlin, Deutschland
+    technologies:
+      - AWS EC2
+      - Auto Scaling
+      - RDS
+      - CloudWatch
+      - Packer
+      - GitLab CI/CD
+      - Windows Server
+    results:
+      - >-
+        Automatisierte AMI-Pipeline für Windows Server mit Packer und GitLab;
+        zuvor das Verbindungsproblem zwischen Packer und Windows-EC2 gelöst, das
+        die Automatisierung im Team blockiert hatte. Grundlage für einen Artikel
+        im AWS-Blog.
+      - >-
+        Verantwortlich für Produktion und Releases über GitLab des AWS-Backends
+        (EC2, Auto Scaling, ELB, RDS, CloudWatch) des Kassensystems der gesamten
+        ICE-Flotte.
+      - >-
+        Unterstützung von Release-Rollouts in Test- und Produktionsumgebungen
+        über GitLab für verschiedene Projekte. Projektsprache Deutsch, Teilnahme
+        an der Rufbereitschaft.
 
 earlyCareer:
-  - company: WebDev Agentur
-    date: 'Sep 2015 - Mai 2018'
-    title: Frontend-Entwickler
+  - date: 'Jul 2018 - Mär 2020'
+    title: Automation Engineer (Werkstudent)
+    company: FlixBus
     location: Berlin, Deutschland
-    description: Webagentur — responsive Websites und SPAs für Kunden aus Handel und Medien
+    description: >-
+      Automatisierung interner Prozesse und Skripte zur Datensynchronisation
+      (PowerShell, SQLite); Integration externer SaaS-Systeme über deren APIs.
+
+  - date: 'Jun 2017 - Jun 2018'
+    title: Systemadministrator (Werkstudent)
+    company: bonify
+    location: Berlin, Deutschland
+    description: >-
+      Administration von Active Directory, Windows Server und pfSense;
+      On-Premises-Servervirtualisierung mit Hyper-V. Einführung des Microsoft-BI-Stacks
+      (Power BI Cloud Service, Power BI Gateway, On-Premises MSSQL/SSIS).
+
+  - date: 'Feb 2012 - Feb 2016'
+    title: Software Implementation Specialist
+    company: Naviga
+    location: Bogotá und Mexiko-Stadt
+    description: >-
+      Implementierung einer Software-Suite für Anzeigenmanagement auf der
+      Infrastruktur der Kunden (Windows, IIS, SQL Server) in Kolumbien und
+      Mexiko. Mit dem Pre-Sales-Team bei Interessenten vor Ort für
+      Live-Produktdemos, danach Umsetzung der Implementierung.
+
+  - date: 'Jul 2008 - Jan 2012'
+    title: Technical Support Analyst
+    company: Banco de Bogotá
+    location: Bogotá, Kolumbien
+    description: >-
+      Domänenadministration (Active Directory, Windows Server, Exchange,
+      VMware); Level-2-Support rund um die Uhr; Administration von HP-ProLiant-
+      und IBM-Servern im Produktionsrechenzentrum.

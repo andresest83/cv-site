@@ -1,74 +1,80 @@
-- title: Programmiersprachen
-  icon: fa-solid fa-code
-  color: blue
-  featured: true
-  tags:
-    - TypeScript
-    - JavaScript
-    - Python
-    - Go
-    - SQL
-
-- title: Frontend
-  icon: fa-solid fa-display
-  color: blue
-  featured: true
-  tags:
-    - React
-    - Next.js
-    - Vue.js
-    - HTML/CSS
-    - Tailwind CSS
-
-- title: Backend
-  icon: fa-solid fa-server
-  color: teal
-  featured: true
-  tags:
-    - Node.js
-    - Express
-    - FastAPI
-    - Django
-    - GraphQL
-    - REST APIs
-
-- title: Datenbanken
-  icon: fa-solid fa-database
-  color: teal
-  featured: true
-  tags:
-    - PostgreSQL
-    - Redis
-    - MongoDB
-    - Elasticsearch
-
-- title: Cloud & DevOps
+- title: Cloud und Infrastructure as Code
   icon: fa-solid fa-cloud
-  color: green
+  color: blue
   featured: true
   tags:
     - AWS
-    - Docker
-    - Kubernetes
+    - Google Cloud
     - Terraform
+    - Terragrunt
+    - AWS CDK
+    - Amazon Bedrock
+    - Amazon SageMaker
+    - EKS
+    - ECS
+    - AWS Fargate
+    - Lambda
+    - AWS Glue
+    - Amazon Athena
+    - AWS Lake Formation
+    - Amazon Redshift Serverless
+    - Transit Gateway
+    - VPC
+    - IAM
+    - Amazon S3
+    - KMS
+
+- title: CI/CD und GitOps
+  icon: fa-solid fa-code-branch
+  color: teal
+  featured: true
+  tags:
+    - GitLab CI/CD
     - GitHub Actions
-    - CI/CD
-
-- title: Testing
-  icon: fa-solid fa-vial
-  color: green
-  tags:
-    - Jest
-    - Vitest
-    - Playwright
-    - pytest
-
-- title: Tools & Methoden
-  icon: fa-solid fa-wrench
-  color: purple
-  tags:
-    - Git
+    - ArgoCD
+    - AWS CodePipeline
+    - AWS CodeBuild
+    - Packer
+    - TFSec
+    - Kubernetes
+    - Helm
+    - Python
+    - Bash
     - Linux
-    - Agile/Scrum
-    - Code Review
-    - Technische Dokumentation
+    - Docker
+    - PowerShell
+    - SQL
+    - API-Integration
+
+- title: Observability
+  icon: fa-solid fa-chart-line
+  color: amber
+  featured: true
+  tags:
+    - Grafana
+    - OpenTelemetry (ADOT)
+    - AWS X-Ray
+    - Amazon CloudWatch
+
+- title: Data und AI
+  icon: fa-solid fa-brain
+  color: purple
+  featured: true
+  tags:
+    - PySpark
+    - Apache Iceberg
+    - BigQuery
+    - Retrieval-Augmented Generation (RAG)
+    - Whisper / whisper.cpp
+    - Speech-to-Text (STT)
+    - Text-to-Speech (TTS)
+    - vLLM
+    - MLflow
+    - Blockchain
+    - Ethereum
+    - Neo4j
+    - JanusGraph
+    - Ollama
+    - pgvector
+    - n8n
+    - AWS Budgets und Cost Explorer

@@ -1,5 +1,5 @@
 defaultLocale: en
-locales: [en]
+locales: [en, de]
 
 en:
   lang: en
@@ -51,16 +51,16 @@ de:
   altLang: en
   altLangLabel: EN
   altLangUrl: /
-  summary: Zusammenfassung
+  summary: Profil
   experience: Berufserfahrung
   education: Ausbildung
-  skills: Fähigkeiten
+  skills: Kenntnisse
   certifications: Zertifizierungen
   projectOverview: Projektübersicht
   teamFocus: Team-Fokus
   roleFocus: Rollen-Fokus
-  resultsImpact: Ergebnisse & Auswirkungen
-  earlierCareer: Frühere Karriere
+  resultsImpact: Ergebnisse
+  earlierCareer: Frühere Stationen
   issued: 'Ausgestellt:'
   project: 'Projekt:'
   searchSkills: 'Fähigkeiten suchen...'
@@ -85,6 +85,6 @@ de:
   footerDownload: PDF herunterladen
   footerCredly: Zertifizierungsbadges verifizierbar auf
   metaDescription: >-
-    Lebenslauf von {{name}}, {{title}}, mit {{years}}+ Jahren Erfahrung in Softwareentwicklung, Webanwendungen und verteilten Systemen.
+    Lebenslauf von {{name}}, {{title}}, mit {{years}} Jahren Erfahrung in AWS-Cloud-Plattformen, Infrastructure as Code sowie Daten- und AI-Infrastruktur.
   ogDescription: >-
-    Professioneller Lebenslauf: {{years}}+ Jahre in Softwareentwicklung, Full-Stack-Entwicklung und Cloud-nativen Anwendungen.
+    Lebenslauf: {{years}} Jahre AWS Platform Engineering, Infrastructure as Code sowie Daten- und AI-Infrastruktur.
