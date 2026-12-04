@@ -1,9 +1,22 @@
-groups:
+singles:
   - institution: Technische Universität Berlin
-    date: '2011 - 2015'
+    date: '2017 - 2020'
     location: Berlin, Deutschland
-    degrees:
-      - date: '2011 - 2014'
-        title: 'Bachelor of Science in Informatik'
-      - date: '2014 - 2015'
-        title: 'Master of Science in Software Engineering'
+    title: 'M.Sc. Information Systems Management'
+    description: >-
+      Masterarbeit: Analyse moderner Blockchain-Netzwerke mit Graphdatenbanken.
+      Zitiert in zwei begutachteten Veröffentlichungen, darunter die IEEE
+      International Conference on Blockchain 2022.
+    links:
+      - label: Masterarbeit auf ResearchGate
+        url: https://www.researchgate.net/publication/352212089_Analysis_of_modern_blockchain_networks_using_graph_databases
+
+  - institution: Universidad Distrital Francisco José de Caldas
+    date: '2008 - 2010'
+    location: Bogotá, Kolumbien
+    title: 'Spezialisierung IT-Projektmanagement'
+
+  - institution: Universidad Industrial de Santander
+    date: '2001 - 2008'
+    location: Bucaramanga, Kolumbien
+    title: 'B.Sc. Informatik'
