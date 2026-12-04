@@ -1,11 +1,11 @@
 paragraphs:
   - >-
     Cloud Platform Engineer mit {{yearsOfExperience}} Jahren Erfahrung, vom
-    Rechenzentrum bis zu produktiven Daten- und AI-Plattformen auf AWS.
-    Schwerpunkt: Datenplattformen und GenAI-Lösungen von der Pipeline bis zur
-    Anwendung, etwa ein Iceberg-Lakehouse mit AWS Glue und PySpark und darauf
-    ein agentischer Text-to-SQL-Assistent auf Amazon Bedrock. Python, SQL,
-    Terraform und AWS CDK, mit CI/CD als Grundlage für den produktiven Betrieb.
-    Ehemals AWS Professional Services: Beratung direkt mit den
-    Engineering-Teams der Kunden, Projekte in sieben Ländern und drei Sprachen,
-    auch auf Deutsch.
+    Rechenzentrum bis zu produktiven AI-Plattformen auf AWS. Baut die
+    Plattformen, auf denen Daten- und AI-Teams arbeiten, und bringt
+    AI-Workloads vom Proof of Concept in die Produktion: ein agentischer
+    Assistent auf Amazon Bedrock, RAG-Plattformen und Lakehouse-Pipelines,
+    umgesetzt als Infrastructure as Code mit CI/CD. Ehemals AWS Professional
+    Services, direkt mit den Engineering-Teams der Kunden in regulierten
+    Branchen (Automobil, Logistik, Pharma, Chemie und Bahn), in Projekten in
+    sieben Ländern und drei Sprachen.
