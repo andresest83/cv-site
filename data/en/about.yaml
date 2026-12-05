@@ -1,10 +1,10 @@
 paragraphs:
   - >-
     Cloud platform engineer, {{yearsOfExperience}} years from bare-metal
-    datacenters to production AI platforms on AWS. Builds the platforms that
-    data and AI teams run on, and takes AI workloads from proof of concept to
-    production: an agentic assistant on Amazon Bedrock, RAG platforms and
-    lakehouse pipelines, delivered as infrastructure as code with CI/CD. Former
-    AWS Professional Services, working directly with customer engineering teams
-    in regulated industries (automotive, logistics, pharmaceutical, chemical and
-    rail), on projects in seven countries, in three languages.
+    datacenters to production AI platforms. Since 2021, deploying, securing and
+    troubleshooting infrastructure inside customer-owned AWS accounts,
+    alongside customer engineering teams: Terraform and Helm, Kubernetes (EKS,
+    ArgoCD), least-privilege IAM, Security Hub and TFSec, bringing projects from
+    DEV to PROD. Migrated 42 critical KRITIS accounts with an AI coding agent
+    behind a human review gate and a clean Terraform plan. Former AWS
+    Professional Services, on projects in seven countries, in three languages.

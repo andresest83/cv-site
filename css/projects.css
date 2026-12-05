@@ -47,7 +47,7 @@
   }
 
   .projects-list li {
-    font-size: 8.5pt;
+    font-size: 10pt;
   }
 
   .projects-list a i {
@@ -57,7 +57,7 @@
   .projects-list a::after {
     content: ' (' attr(href) ')';
     font-weight: 400;
-    font-size: 7.5pt;
+    font-size: 9pt;
     color: #555;
   }
 }
@@ -71,7 +71,7 @@
 
 @media print {
   .projects-subsection-title {
-    font-size: 9pt;
+    font-size: 10.5pt;
     margin: 6pt 0 2pt;
   }
 }

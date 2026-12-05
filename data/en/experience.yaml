@@ -22,28 +22,25 @@ singles:
     results:
       - >-
         Run platform engineering across six AWS projects for an automotive
-        group, entirely in Terraform pipelines running on GitLab/GitHub. Supported
-        the migration of the workloads from GitLab to GitHub and built a unified
-        Grafana dashboard aggregating metrics from all six, including a Bedrock AI
-        RAG system. Also delivered security-posture work with the client security
+        group in Terraform pipelines on GitLab/GitHub: supported the GitLab to
+        GitHub migration, built a unified Grafana dashboard across all six
+        (including a Bedrock RAG system), and worked with the client security
         team to bring two projects from DEV to PROD.
       - >-
         Built an end-to-end GenAI data platform for a premium automotive
         manufacturer: a Glue and PySpark ETL pipeline consolidating
         production-line data into an Apache Iceberg lakehouse, fronted by an
         agentic assistant on Amazon Bedrock querying Athena through a Converse
-        API. Production-line staff who write no code now ask in natural language
-        instead of queueing behind the one engineer who could query the
-        underlying Oracle database. The assistant returns the SQL it generated, so
-        a harder question can be passed straight to an engineer to extend.
-        Engagement delivered entirely in German.
+        API. Production-line staff now ask in natural language instead of
+        queueing behind the one engineer who could query the Oracle database. The
+        assistant returns the SQL it generated, so engineers can extend it.
+        Delivered in German.
       - >-
         Migrated 42 of a logistics and shipping enterprise's most critical AWS
         accounts to a standardized Terragrunt and GitLab CI/CD model in a
         KRITIS-regulated environment, including the Shared Transit Gateway that
-        all ~350 accounts in the estate route through. Used an AI coding agent
-        to drive the repetitive conversion, with a human review gate and a clean
-        Terraform plan as the bar for every repository.
+        all ~350 accounts route through. An AI coding agent drove the
+        conversion, behind a human review gate and a clean Terraform plan.
       - >-
         Ran DevOps for a commercial-vehicle manufacturer's hub-and-spoke data
         lake and RAG platform: AWS CDK and GitLab CI/CD, Lake Formation
@@ -69,13 +66,12 @@ singles:
         a Flask API handling OAuth2 authentication over Trino with mTLS and IAM,
         running on ECS Fargate behind an Application Load Balancer, with ECR, VPC
         endpoints and KMS-encrypted Secrets Manager, all provisioned in
-        Terraform. Delivered query-indexing recommendations and load testing for
-        large datasets.
+        Terraform.
       - >-
         Migrated a manually managed Kubernetes cluster to Terraform and
         implemented GitOps CI/CD with GitHub Actions and ArgoCD.
 
-  - company: AWS Professional Services
+  - company: Amazon Web Services
     date: 'Nov 2021 - Jul 2024'
     title: DevOps Consultant
     location: Berlin, Germany
@@ -96,10 +92,8 @@ singles:
       - Helm
       - TFSec
     links:
-      - label: 'AWS case study: Boehringer Ingelheim, Dataland'
-        url: https://aws.amazon.com/solutions/case-studies/boehringer-ingelheim-case-study/
-      - label: 'AWS case study: Covestro data governance with Amazon DataZone'
-        url: https://aws.amazon.com/blogs/big-data/scaling-data-governance-with-amazon-datazone-covestro-success-story/
+      - label: 'AWS Blog (2022): Convert Ansible playbooks for AMI creation into EC2 Image Builder components'
+        url: https://aws.amazon.com/blogs/modernizing-with-aws/ansible-playbooks-ec2-image-builder-components/
     results:
       - >-
         Boehringer Ingelheim, Dataland (approx. one year). GxP-regulated
@@ -153,7 +147,7 @@ singles:
         Implemented an automated AMI customization pipeline for Windows Server
         with Packer and GitLab, after solving the Packer-to-Windows-EC2
         connection problem that had blocked this automation for the team. This
-        served as a foundation for an article written later for the AWS Blog Post.
+        later became the basis for an article on the AWS Blog.
       - >-
         Responsible for the production and new releases via GitLab of the AWS
         backend (EC2, Auto Scaling, ELB, RDS, CloudWatch) of the point-of-sale

@@ -65,6 +65,7 @@
     - Apache Iceberg
     - BigQuery
     - Retrieval-Augmented Generation (RAG)
+    - n8n
     - Whisper / whisper.cpp
     - Speech-to-Text (STT)
     - Text-to-Speech (TTS)
@@ -76,5 +77,4 @@
     - JanusGraph
     - Ollama
     - pgvector
-    - n8n
     - AWS Budgets und Cost Explorer

@@ -92,7 +92,7 @@
   /* === Page setup === */
   @page {
     size: portrait;
-    margin: 6mm;
+    margin: 15mm;
   }
 
   /* Ligatures break ATS keyword matching: "Certified" extracts as "Certiﬁed",
@@ -114,7 +114,7 @@
   body {
     background: white !important;
     color: #1f2937 !important;
-    font-size: 9pt;
+    font-size: 10.5pt;
     line-height: 1.28;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
@@ -174,27 +174,27 @@
   }
 
   .hero-name {
-    font-size: 17pt !important;
+    font-size: 20pt !important;
     font-weight: 800 !important;
     margin-bottom: 2pt !important;
     color: #0f2b5c !important;
   }
 
   .hero-title {
-    font-size: 10.5pt !important;
+    font-size: 12.5pt !important;
     font-weight: 600 !important;
     color: #1e293b !important;
     margin-bottom: 3pt !important;
   }
 
   .hero-contact {
-    font-size: 8.5pt !important;
+    font-size: 10pt !important;
     color: #475569 !important;
   }
 
   .hero-location {
     margin-bottom: 0 !important;
-    font-size: 8.5pt !important;
+    font-size: 10pt !important;
   }
 
   .hero-location-link {
@@ -209,7 +209,7 @@
 
   .print-contact {
     display: block !important;
-    font-size: 8.5pt !important;
+    font-size: 10pt !important;
     color: #475569 !important;
     margin-top: 2pt !important;
   }
@@ -242,12 +242,12 @@
   }
 
   .language-name {
-    font-size: 8pt !important;
+    font-size: 9.5pt !important;
     font-weight: 600 !important;
   }
 
   .language-level {
-    font-size: 7.5pt !important;
+    font-size: 9pt !important;
     color: #666 !important;
   }
 
@@ -273,7 +273,7 @@
   }
 
   .section-title {
-    font-size: 11pt !important;
+    font-size: 13pt !important;
     font-weight: 700 !important;
     margin-bottom: 3pt !important;
     padding-bottom: 2pt !important;
@@ -288,7 +288,7 @@
   }
 
   .section-text {
-    font-size: 8.8pt !important;
+    font-size: 10.5pt !important;
     line-height: 1.35 !important;
     margin-bottom: 3pt !important;
     color: #333 !important;
@@ -325,14 +325,14 @@
 
   .timeline-date,
   .position-date {
-    font-size: 8pt !important;
+    font-size: 9.5pt !important;
     color: #475569 !important;
     font-weight: 600 !important;
     margin-bottom: 1pt !important;
   }
 
   .timeline-company {
-    font-size: 10pt !important;
+    font-size: 12pt !important;
     font-weight: 700 !important;
     color: #0f172a !important;
     margin-bottom: 1pt !important;
@@ -347,13 +347,13 @@
   }
 
   .company-position {
-    font-size: 9pt !important;
+    font-size: 10.5pt !important;
     color: #334155 !important;
     margin-bottom: 1pt !important;
   }
 
   .position-item .timeline-title {
-    font-size: 9pt !important;
+    font-size: 10.5pt !important;
     font-weight: 600 !important;
     margin-bottom: 0 !important;
     color: #0f172a !important;
@@ -361,7 +361,7 @@
   }
 
   .position-item .timeline-project {
-    font-size: 8.5pt !important;
+    font-size: 10pt !important;
     color: #334155 !important;
     margin-bottom: 2pt !important;
     display: inline !important;
@@ -377,27 +377,27 @@
   }
 
   .timeline-title {
-    font-size: 9pt !important;
+    font-size: 10.5pt !important;
     font-weight: 600 !important;
     margin-bottom: 1pt !important;
     color: #0f172a !important;
   }
 
   .timeline-location {
-    font-size: 8pt !important;
+    font-size: 9.5pt !important;
     color: #64748b !important;
     margin-bottom: 2pt !important;
     font-style: italic !important;
   }
 
   .timeline-project {
-    font-size: 8.5pt !important;
+    font-size: 10pt !important;
     color: #334155 !important;
     margin-bottom: 2pt !important;
   }
 
   .timeline-description {
-    font-size: 8.5pt !important;
+    font-size: 10pt !important;
     line-height: 1.28 !important;
     color: #333 !important;
   }
@@ -461,7 +461,7 @@
 
   .tech-tag {
     display: inline !important;
-    font-size: 8.5pt !important;
+    font-size: 10pt !important;
     padding: 0 !important;
     background: none !important;
     color: #333 !important;
@@ -480,7 +480,7 @@
 
   /* Project inline links — compact for print */
   .project-inline-links a {
-    font-size: 8pt !important;
+    font-size: 9.5pt !important;
     color: #1a56db !important;
   }
 
@@ -490,7 +490,7 @@
 
   .project-inline-links a::after {
     content: ' (' attr(href) ')';
-    font-size: 7pt;
+    font-size: 8.5pt;
     color: #555;
   }
 
@@ -504,8 +504,8 @@
   }
 
   .project-links::before {
-    content: ' | Links: ' !important;
-    font-size: 8.5pt !important;
+    content: none !important;
+    font-size: 10pt !important;
     font-weight: 600 !important;
     color: #333 !important;
   }
@@ -515,7 +515,7 @@
   }
 
   .project-links a {
-    font-size: 8.5pt !important;
+    font-size: 10pt !important;
     color: #1a56db !important;
     padding: 0 !important;
   }
@@ -540,7 +540,7 @@
   }
 
   .early-career-title {
-    font-size: 9.5pt !important;
+    font-size: 11pt !important;
     margin-bottom: 2pt !important;
   }
 
@@ -557,7 +557,8 @@
   }
 
   .early-career-date {
-    font-size: 8pt !important;
+    font-size: 9.5pt !important;
+    flex: 0 0 auto !important;
     min-width: 92pt !important;
     white-space: nowrap !important;
     color: #475569 !important;
@@ -568,7 +569,7 @@
   }
 
   .early-career-role {
-    font-size: 8.8pt !important;
+    font-size: 10.5pt !important;
   }
 
   .early-career-separator {
@@ -577,11 +578,11 @@
 
   .early-career-separator::before {
     content: ' | ' !important;
-    font-size: 8.8pt !important;
+    font-size: 10.5pt !important;
   }
 
   .early-career-company {
-    font-size: 8.8pt !important;
+    font-size: 10.5pt !important;
   }
 
   .early-career-location {
@@ -592,7 +593,7 @@
     display: inline !important;
     width: auto !important;
     margin: 0 !important;
-    font-size: 8.8pt !important;
+    font-size: 10.5pt !important;
   }
 
   .early-career-description::before {
@@ -612,7 +613,8 @@
   }
 
   .education-date {
-    font-size: 8pt !important;
+    font-size: 9.5pt !important;
+    flex: 0 0 auto !important;
     min-width: 92pt !important;
     white-space: nowrap !important;
     color: #475569 !important;
@@ -623,16 +625,16 @@
   }
 
   .education-degree {
-    font-size: 8.8pt !important;
+    font-size: 10.5pt !important;
   }
 
   .education-institution {
-    font-size: 8.8pt !important;
+    font-size: 10.5pt !important;
   }
 
   .education-location {
     display: inline !important;
-    font-size: 8.5pt !important;
+    font-size: 10pt !important;
     font-style: italic !important;
   }
 
@@ -653,7 +655,13 @@
     border-radius: 0 !important;
     text-decoration: none !important;
     color: inherit !important;
-    width: 48% !important;
+    width: 100% !important;
+  }
+
+  .certification-item::before {
+    content: '\2022' !important;
+    flex: 0 0 10pt !important;
+    font-size: 10pt !important;
   }
 
   .certification-logo {
@@ -665,7 +673,7 @@
   }
 
   .certification-title {
-    font-size: 8.5pt !important;
+    font-size: 10pt !important;
     font-weight: 500 !important;
     line-height: 1.35 !important;
     -webkit-line-clamp: unset !important;
@@ -722,7 +730,7 @@
 
   .skill-category-title {
     display: inline !important;
-    font-size: 8pt !important;
+    font-size: 9.5pt !important;
     font-weight: 700 !important;
     margin-bottom: 0 !important;
     color: #0f172a !important;
@@ -747,7 +755,7 @@
 
   #skills .skill-tag {
     display: inline !important;
-    font-size: 7.5pt !important;
+    font-size: 9pt !important;
     line-height: 1.2 !important;
     padding: 0 !important;
     background: none !important;
