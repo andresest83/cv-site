@@ -113,10 +113,10 @@ async function generatePdf() {
         format: 'A4',
         printBackground: true,
         margin: {
-          top: '8mm',
-          right: '8mm',
-          bottom: '8mm',
-          left: '8mm',
+          top: '15mm',
+          right: '15mm',
+          bottom: '15mm',
+          left: '15mm',
         },
       });
 

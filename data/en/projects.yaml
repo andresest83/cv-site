@@ -1,30 +1,36 @@
 projects:
   - title: AskCarlJung
     description: >-
-      RAG system over C. G. Jung's books that answers only from his texts, cites
-      book, chapter and real author, and refuses when the answer isn't there.
-      Runs locally (Ollama, Postgres/pgvector, Docker). A golden set of 41
-      questions measures retrieval quality (hit@5 0.95, MRR 0.89), and an n8n
-      workflow runs the eval and alerts on Telegram when quality drops.
+      Domain-specific RAG assistant over C. G. Jung's works (30 books, 18k
+      passages), for both research questions and personal ones,
+      answering only from the source texts with citations to book, chapter and
+      real author. Fine-tuned IBM Granite 4.2 8B with QLoRA on 1,800 examples
+      (synthetic data from a teacher model, filtered by an LLM judge calibrated
+      against hand labels): test pass rate rose from 43/62 to 56/62 against the
+      prompt-only baseline, with crisis detection up from 18/26 to 25/26.
+      Postgres/pgvector retrieval (hit@5 0.95), two-layer safety design, and an
+      n8n workflow that alerts on quality drops.
+    url: https://github.com/andresest83/askcarljung
 
   - title: KubunDictate
     description: >-
-      Self-hosted speech-to-text service. Whisper stays resident in GPU VRAM on a
-      home server, and any client on the local network transcribes against it.
-      Replaced a paid SaaS subscription.
+      Self-hosted speech-to-text service. Whisper stays resident in GPU
+      VRAM on a home server, and any client on the local network
+      transcribes against it.
     url: https://github.com/andresest83/kubundictate
 
   - title: Kubun Notes
     description: >-
-      Android app for taking notes from physical books without marking them:
-      photograph a page, OCR turns it into selectable text. Dictation runs on
-      whisper.cpp entirely on the device, so audio never leaves the phone.
-      Submitted for release on Google Play.
-    url: https://notes.kubun.live
+      Android app on Google Play for taking notes from physical books
+      without marking them: photograph a page and OCR turns it into
+      selectable text. Dictation runs on whisper.cpp entirely on the
+      device, so audio never leaves the phone.
+    url: https://play.google.com/store/apps/details?id=com.kubun.booknotes&hl=en
 
   - title: Kubun Translate
     description: >-
-      Prototype for face-to-face translation. The screen splits in two with the
-      far half rotated 180 degrees, so the person opposite reads upright. Chains
-      Deepgram speech-to-text, DeepL translation and InWorld speech synthesis.
+      Face-to-face translation app. The screen splits in two with the far
+      half rotated 180 degrees, so the person opposite reads upright.
+      Chains Deepgram speech-to-text, DeepL translation and InWorld speech
+      synthesis.
     url: https://translate.kubun.live

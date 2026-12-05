@@ -21,12 +21,11 @@ singles:
       - Grafana
     results:
       - >-
-        Platform Engineering für sechs AWS-Projekte eines Automobilkonzerns,
-        vollständig in Terraform-Pipelines auf GitLab/GitHub: Migration von
+        Platform Engineering für sechs AWS-Projekte eines Automobilkonzerns
+        in Terraform-Pipelines auf GitLab/GitHub: Migration von
         GitLab zu GitHub, ein zentrales Grafana-Dashboard für alle sechs
         Projekte (darunter ein RAG-System auf Amazon Bedrock) und
-        Security-Posture-Arbeit mit dem Kunden, um zwei Projekte nach PROD zu
-        bringen.
+        Security-Posture-Arbeit mit dem Kunden für zwei Projekte bis PROD.
       - >-
         Aufbau einer GenAI-Datenplattform für einen Premium-Automobilhersteller:
         eine ETL-Pipeline mit AWS Glue und PySpark konsolidiert
@@ -34,22 +33,20 @@ singles:
         Assistent auf Amazon Bedrock, der Athena über die Converse API abfragt.
         Mitarbeitende aus der Produktion fragen jetzt in natürlicher Sprache,
         statt auf den einen Engineer mit Zugriff auf die Oracle-Datenbank zu
-        warten. Der Assistent gibt das erzeugte SQL zurück.
-        Projekt vollständig auf Deutsch durchgeführt.
+        warten. Der Assistent gibt das erzeugte SQL zurück. Auf Deutsch
+        durchgeführt.
       - >-
         Migration von 42 der kritischsten AWS-Accounts eines Logistik- und
         Schifffahrtsunternehmens auf ein standardisiertes Modell mit Terragrunt
         und GitLab CI/CD in einer KRITIS-regulierten Umgebung, inklusive des
         Shared Transit Gateway, über das alle rund 350 Accounts routen. Ein
-        AI-Coding-Agent übernahm die repetitive Umstellung, mit manuellem Review
-        und einem sauberen Terraform Plan als Abnahmekriterium für jedes
-        Repository.
+        AI-Coding-Agent übernahm die Umstellung, mit manuellem Review und einem
+        sauberen Terraform Plan als Abnahmekriterium.
       - >-
         DevOps für den Hub-and-Spoke-Data-Lake und die RAG-Plattform eines
         Nutzfahrzeugherstellers: AWS CDK und GitLab CI/CD, accountübergreifende
         Datenfreigabe mit Lake Formation und Behebung aller AWS-Security-Hub-Findings
-        im Account eines vLLM-basierten RAG-Workloads (Retrieval-Augmented
-        Generation).
+        im Account eines vLLM-basierten RAG-Workloads.
 
   - company: MHP - A Porsche Company
     date: 'Nov 2024 - Mai 2025'
@@ -68,13 +65,12 @@ singles:
         Konzeption und Deployment einer sicheren AWS-Middleware für Abfragen auf
         Starburst-Daten: eine Flask-API mit OAuth2-Authentifizierung über Trino
         mit mTLS und IAM, betrieben auf ECS Fargate hinter einem Application Load
-        Balancer, mit ECR, VPC Endpoints und KMS-verschlüsseltem Secrets Manager,
-        vollständig in Terraform. Dazu Indizierungsempfehlungen und Lasttests.
+        Balancer, mit ECR, VPC Endpoints und Secrets Manager (KMS), in Terraform.
       - >-
         Migration eines manuell verwalteten Kubernetes-Clusters nach Terraform
         und Einführung von GitOps-CI/CD mit GitHub Actions und ArgoCD.
 
-  - company: AWS Professional Services
+  - company: Amazon Web Services
     date: 'Nov 2021 - Jul 2024'
     title: DevOps Consultant
     location: Berlin, Deutschland
@@ -95,10 +91,8 @@ singles:
       - Helm
       - TFSec
     links:
-      - label: 'AWS-Fallstudie: Boehringer Ingelheim, Dataland'
-        url: https://aws.amazon.com/solutions/case-studies/boehringer-ingelheim-case-study/
-      - label: 'AWS-Fallstudie: Covestro, Data Governance mit Amazon DataZone'
-        url: https://aws.amazon.com/blogs/big-data/scaling-data-governance-with-amazon-datazone-covestro-success-story/
+      - label: 'AWS Blog (2022): Convert Ansible playbooks for AMI creation into EC2 Image Builder components'
+        url: https://aws.amazon.com/blogs/modernizing-with-aws/ansible-playbooks-ec2-image-builder-components/
     results:
       - >-
         Boehringer Ingelheim, Dataland (ca. ein Jahr). GxP-regulierte
