@@ -1,7 +1,7 @@
 # Rendered as a flat grid in file order, two per row on desktop. The `group` key
 # is required by the schema but never displayed, so file order is the page
-# order: all AWS credentials first (most senior first), then one each from
-# NVIDIA, Google Cloud and HashiCorp.
+# order: all AWS credentials first (most senior first), then NVIDIA,
+# Nebius, Google Cloud and HashiCorp.
 - group: Certifications
   cssClass: cert-aws
   certs:
@@ -31,6 +31,11 @@
       image: /images/certs/nvidia-ai-infrastructure-operations-associate.webp
       alt: NVIDIA Certified Associate, AI Infrastructure and Operations
       issued: 'Sep 2026'
+
+    - title: 'Nebius Certified Agentic AI Builder - Associate'
+      image: /images/certs/nebius-agentic-ai-builder-associate.webp
+      alt: Nebius Certified Agentic AI Builder, Associate
+      issued: 'Dec 2026'
 
     - title: 'Google Cloud Certified - Associate Data Practitioner'
       image: /images/certs/google-cloud-associate-data-practitioner.webp
