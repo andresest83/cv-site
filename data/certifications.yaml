@@ -32,14 +32,14 @@
       alt: NVIDIA Certified Associate, AI Infrastructure and Operations
       issued: 'Sep 2026'
 
-    - title: 'Nebius Certified Agentic AI Builder - Associate'
+    - title: 'Nebius Agentic AI Builder Certification'
       image: /images/certs/nebius-agentic-ai-builder-associate.webp
-      alt: Nebius Certified Agentic AI Builder, Associate
+      alt: Nebius Agentic AI Builder Certification
       issued: 'Dec 2026'
 
-    - title: 'Nebius Certified AI CloudOps Engineer - Associate'
+    - title: 'Nebius AI CloudOps Engineer Certification'
       image: /images/certs/nebius-ai-cloudops-engineer-associate.webp
-      alt: Nebius Certified AI CloudOps Engineer, Associate
+      alt: Nebius AI CloudOps Engineer Certification
       issued: 'Dec 2026'
 
     - title: 'Google Cloud Certified - Associate Data Practitioner'
